@@ -240,7 +240,7 @@ const copy = {
         date: 'JUN 2025 — OCT 2025',
         role: 'AI Engineer Intern',
         company: 'XAI · Rabat',
-        description: 'Designed and developed an end-to-end Retrieval-Augmented Generation (RAG) platform for context-aware question answering over news data. Built a data ingestion and semantic retrieval pipeline using NewsAPI, Google Generative AI embeddings, MongoDB Atlas, and K-Nearest Neighbors (KNN) vector search. Integrated Gemini with LangChain to generate context-grounded responses based on retrieved information. Deployed the solution through a FastAPI REST API, containerized the application with Docker, and implemented CI/CD automation using GitHub Actions.',
+        description: 'Designed and Developed a RAG system enabling users to query news articles using natural language and receive context-aware answers from indexed documents. Implemented an architecture combining FastAPI, Gemini, MongoDB Atlas, and vector embeddings, with semantic search and reranking to improve retrieval relevance. Evaluation and Optimization: Integrated RAGAS, DeepEval, and MLflow to evaluate and monitor system performance, improving Context Precision from 0.49 to 0.90 through reranking.',
         logo: publicAsset('XAI.jpg'),
         logoAlt: 'XAI logo',
       },
@@ -427,7 +427,8 @@ const copy = {
         date: 'JUIN 2025 — OCT. 2025',
         role: 'Stagiaire AI Engineer',
         company: 'XAI · Rabat',
-        description: 'Conception et développement d’une plateforme de génération augmentée par récupération (RAG) permettant de produire des réponses contextualisées à partir de données issues de l’actualité. Mise en place d’un pipeline d’ingestion et de recherche sémantique combinant NewsAPI, les embeddings de Google Generative AI, MongoDB Atlas et la recherche vectorielle par K plus proches voisins (KNN). Intégration de Gemini avec LangChain pour générer des réponses fondées sur les informations récupérées. Développement d’une API REST avec FastAPI, conteneurisation de l’application avec Docker et automatisation du pipeline CI/CD avec GitHub Actions.',
+        description: 'Conception et Développement d’un système RAG permettant d’interroger des actualités en langage naturel et de générer des réponses contextualisées à partir de documents indexés. Mise en place d’une architecture combinant FastAPI, Gemini, MongoDB Atlas et embeddings vectoriels, avec recherche sémantique et reranking pour améliorer la pertinence des résultats. 
+Évaluation et optimisation : intégration de RAGAS, DeepEval et MLflow pour mesurer et suivre les performances du système, avec une amélioration du Context Precision de 0,49 à 0,90 grâce au reranking.',
         logo: publicAsset('XAI.jpg'),
         logoAlt: 'Logo de XAI',
       },
